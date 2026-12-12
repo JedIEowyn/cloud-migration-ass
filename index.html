@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kwik-Homes Cloud Migration</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    color: black;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: #cc0000;
+    color: white;
+    padding: 20px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hero Section */
+
+.hero {
+    background-color: white;
+    color: black;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 2px solid #cccccc;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #cc0000;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    width: 80%;
+    margin: auto;
+    color: black;
+}
+
+/* Sections */
+
+.section {
+    padding: 60px 0;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: black;
+}
+
+.section p {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Cards */
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border: 1px solid #cccccc;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+}
+
+.card h3 {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.card p {
+    text-align: left;
+}
+
+/* Growth Section */
+
+.growth {
+    background: white;
+    color: black;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.growth h2 {
+    color: black;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.stat {
+    background: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 200px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stat h3 {
+    font-size: 2rem;
+    color: #cc0000;
+}
+
+/* Footer */
+
+footer {
+    background: #cc0000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+
+@media(max-width: 768px){
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        width: 95%;
+    }
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .stats {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+
+            <div class="logo">Kwik-Homes</div>
+
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+            </ul>
+
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-content">
+
+        <h1>Kwik-Homes Cloud Migration</h1>
+
+        <p>
+            Cloud Computing Assignment
+        </p>
+
+        <p>
+            Analysis of cloud migration strategies to support scalability,
+            security and business growth requirements.
+        </p>
+
+    </div>
+</section>
+
+<section id="overview" class="section">
+    <div class="container">
+
+        <h2>Company Overview</h2>
+
+        <p>
+            Kwik-Homes is a rapidly growing hospitality company operating
+            mobile and web applications that compete with platforms such as
+            Airbnb. The organisation currently supports approximately 5,000
+            concurrent users and expects significant growth within the next
+            two years.
+        </p>
+
+    </div>
+</section>
+
+<section id="challenges" class="section">
+    <div class="container">
+
+        <h2>Current Challenges</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Scalability Issues</h3>
+
+                <p>
+                    The existing on-premises infrastructure struggles
+                    to support increasing numbers of users and
+                    application requests.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Traffic Management</h3>
+
+                <p>
+                    Seasonal peaks create performance bottlenecks
+                    and resource allocation challenges.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Security Concerns</h3>
+
+                <p>
+                    Maintaining strong security controls becomes more
+                    complex as the organisation expands.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="growth">
+
+    <h2>Projected Business Growth</h2>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h3>5,000+</h3>
+            <p>Current Concurrent Users</p>
+        </div>
+
+        <div class="stat">
+            <h3>300%</h3>
+            <p>Expected Traffic Increase Within 6 Months</p>
+        </div>
+
+        <div class="stat">
+            <h3>1000%</h3>
+            <p>Expected Traffic Increase Within 1 to 2 Years</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="benefits" class="section">
+    <div class="container">
+
+        <h2>Benefits of Cloud Migration</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Elastic Scaling</h3>
+
+                <p>
+                    Resources can automatically scale according to
+                    business demand and traffic levels.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Improved Reliability</h3>
+
+                <p>
+                    High availability features help minimise downtime
+                    and service disruptions.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Enhanced Security</h3>
+
+                <p>
+                    Cloud providers offer security monitoring,
+                    access controls and backup capabilities.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cost Efficiency</h3>
+
+                <p>
+                    Pay-as-you-go pricing reduces the need for large
+                    upfront hardware investments.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p><strong>Kwik-Homes Cloud Migration Project</strong></p>
+    <p>Cloud Computing Assignment</p>
+    <p>Student Name: Ellie Jimmick</p>
+    <p>Student ID: 25014489</p>
+</footer>
+
+</body>
+</html>
